@@ -1,0 +1,70 @@
+{
+  "root": "results/20261126-223111-gemini-neon-extra-high/workspace",
+  "plain_score": 99.9,
+  "weighted_score": 99.8,
+  "fully_solved": 9,
+  "tasks": {
+    "01": {
+      "passed": 37,
+      "total": 37,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "02": {
+      "passed": 32,
+      "total": 32,
+      "fails": [],
+      "seconds": 0.0
+    },
+    "03": {
+      "passed": 20,
+      "total": 20,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "04": {
+      "passed": 42,
+      "total": 42,
+      "fails": [],
+      "seconds": 0.0
+    },
+    "05": {
+      "passed": 29,
+      "total": 29,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "06": {
+      "passed": 19,
+      "total": 19,
+      "fails": [],
+      "seconds": 9.0
+    },
+    "07": {
+      "passed": 16,
+      "total": 16,
+      "fails": [],
+      "seconds": 2.9
+    },
+    "08": {
+      "passed": 26,
+      "total": 26,
+      "fails": [],
+      "seconds": 8.2
+    },
+    "09": {
+      "passed": 92,
+      "total": 93,
+      "fails": [
+        "deep nesting: RecursionError: maximum recursion depth exceeded"
+      ],
+      "seconds": 0.1
+    },
+    "10": {
+      "passed": 16,
+      "total": 16,
+      "fails": [],
+      "seconds": 5.2
+    }
+  }
+}
