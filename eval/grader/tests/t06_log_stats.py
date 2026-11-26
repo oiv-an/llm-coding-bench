@@ -10,9 +10,21 @@ from datetime import datetime, timedelta, timezone
 from _h import check, eq, fatal, finish, load_module, task_dir
 
 try:
-    m = load_module("logstats.py", "logstats_under_test")
+    _m = load_module("logstats.py", "logstats_under_test")
 except Exception as e:  # noqa: BLE001
     fatal(f"import logstats.py failed: {e}", 1)
+
+
+class _JsonView:
+    """The spec defines the result as JSON, so compare after a JSON round-trip
+    (tuples and lists are the same thing in JSON)."""
+
+    @staticmethod
+    def analyze(*a, **kw):
+        return json.loads(json.dumps(_m.analyze(*a, **kw)))
+
+
+m = _JsonView()
 
 LOG = os.path.join(task_dir(), "data", "access.log")
 EXP_SAMPLE_HEAD = {

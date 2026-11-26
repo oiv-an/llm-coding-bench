@@ -61,7 +61,7 @@
         "burst same second, window 0, sort: got [], expected [('c', 3), ('a', 3), ('b', 3)]",
         "large streamed input: total 0"
       ],
-      "seconds": 3.5
+      "seconds": 3.6
     },
     "07": {
       "passed": 14,

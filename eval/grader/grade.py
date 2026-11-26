@@ -66,6 +66,8 @@ def main():
     ap.add_argument("root")
     ap.add_argument("--out")
     ap.add_argument("--only")
+    ap.add_argument("--merge", action="store_true",
+                    help="keep other tasks from existing <out>/grade.json, re-grade only --only tasks")
     a = ap.parse_args()
     root = os.path.abspath(a.root)
     out = os.path.abspath(a.out or os.path.join(root, ".."))
@@ -73,6 +75,10 @@ def main():
     os.makedirs(out, exist_ok=True)
 
     results = {}
+    prev = os.path.join(out, "grade.json")
+    if a.merge and os.path.exists(prev):
+        old = json.load(open(prev, encoding="utf-8"))["tasks"]
+        results = {num: old[num] for num, *_ in TASKS if num in old and not (only and num in only)}
     for num, folder, test, limit in TASKS:
         if only and num not in only:
             continue
@@ -88,6 +94,7 @@ def main():
 
 
 def write_reports(root, out, results, quiet=False):
+    results = {num: results[num] for num, *_ in TASKS if num in results}
     weight = {num: int(num) for num, *_ in TASKS}
     pct = {k: (v["passed"] / v["total"] if v["total"] else 0.0) for k, v in results.items()}
     plain = round(100 * sum(pct.values()) / len(pct), 1) if pct else 0.0

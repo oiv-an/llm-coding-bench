@@ -1,0 +1,86 @@
+{
+  "root": "results/20261126-215619-kimi-k3/workspace",
+  "plain_score": 95.7,
+  "weighted_score": 94.0,
+  "fully_solved": 4,
+  "tasks": {
+    "01": {
+      "passed": 37,
+      "total": 37,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "02": {
+      "passed": 32,
+      "total": 32,
+      "fails": [],
+      "seconds": 0.0
+    },
+    "03": {
+      "passed": 20,
+      "total": 20,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "04": {
+      "passed": 41,
+      "total": 42,
+      "fails": [
+        "ValueError '1e5': no exception, returned 'Сто тысяч рублей 00 копеек'"
+      ],
+      "seconds": 0.0
+    },
+    "05": {
+      "passed": 29,
+      "total": 29,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "06": {
+      "passed": 18,
+      "total": 19,
+      "fails": [
+        "bad lines and 1xx: ValueError: invalid literal for int() with base 10: 'abc'"
+      ],
+      "seconds": 23.7
+    },
+    "07": {
+      "passed": 15,
+      "total": 16,
+      "fails": [
+        "t_errors: exit 2 for ('done', 'abc')"
+      ],
+      "seconds": 3.1
+    },
+    "08": {
+      "passed": 21,
+      "total": 26,
+      "fails": [
+        "random max size #0: AssertionError: too slow: > 10.0s",
+        "random max size #1: AssertionError: too slow: > 10.0s",
+        "random max size #2: AssertionError: too slow: > 10.0s",
+        "random max size #3: AssertionError: skipped: solve already timed out 3 times",
+        "max size uniform: AssertionError: skipped: solve already timed out 3 times"
+      ],
+      "seconds": 37.0
+    },
+    "09": {
+      "passed": 90,
+      "total": 93,
+      "fails": [
+        "prog 'print 1 2': got ['1'], expected ['Error: SyntaxError (line 1)']",
+        "prog 'print 1 + if 1 then 2 else 3': got ['3'], expected ['Error: SyntaxError (line 1)']",
+        "prog 'print 1\\nprint 2\\nprint 1 +\\n': got ['Error: SyntaxError (line 4)'], expected ['Error: SyntaxError (line 3)']"
+      ],
+      "seconds": 0.1
+    },
+    "10": {
+      "passed": 15,
+      "total": 16,
+      "fails": [
+        "t_truncate_everywhere: cut at 1/11308: write after recovery lost or corrupted"
+      ],
+      "seconds": 36.0
+    }
+  }
+}
