@@ -1,0 +1,79 @@
+{
+  "root": "results/20261126-203317-qwen3.8-max/workspace",
+  "plain_score": 97.6,
+  "weighted_score": 96.2,
+  "fully_solved": 6,
+  "tasks": {
+    "01": {
+      "passed": 37,
+      "total": 37,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "02": {
+      "passed": 32,
+      "total": 32,
+      "fails": [],
+      "seconds": 0.0
+    },
+    "03": {
+      "passed": 20,
+      "total": 20,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "04": {
+      "passed": 41,
+      "total": 42,
+      "fails": [
+        "ValueError '1e5': no exception, returned 'Сто тысяч рублей 00 копеек'"
+      ],
+      "seconds": 0.0
+    },
+    "05": {
+      "passed": 29,
+      "total": 29,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "06": {
+      "passed": 19,
+      "total": 19,
+      "fails": [],
+      "seconds": 15.0
+    },
+    "07": {
+      "passed": 15,
+      "total": 16,
+      "fails": [
+        "t_errors: exit 2 for ('done', 'abc')"
+      ],
+      "seconds": 2.8
+    },
+    "08": {
+      "passed": 26,
+      "total": 26,
+      "fails": [],
+      "seconds": 13.9
+    },
+    "09": {
+      "passed": 90,
+      "total": 93,
+      "fails": [
+        "prog 'print not 0; print not 5; print not not 7': got ['Error: SyntaxError (line 1)'], expected ['1', '0', '1']",
+        "prog 'print 1\\n\\n;;  ; print 2  # c\\n# only comment\\n': got ['Error: SyntaxError (line 4)'], expected ['1', '2']",
+        "deep nesting: RecursionError: maximum recursion depth exceeded"
+      ],
+      "seconds": 0.1
+    },
+    "10": {
+      "passed": 14,
+      "total": 16,
+      "fails": [
+        "t_truncate_everywhere: cut at 1/13690: write after recovery lost or corrupted",
+        "t_garbage_tail: open failed with garbage b'yB\\xbd\\xf2!\\x06\\xf0\\x84wb': UnicodeDecodeError: 'utf-8' codec can't decode byte 0xbd in position 1465: invalid start byte"
+      ],
+      "seconds": 5.1
+    }
+  }
+}

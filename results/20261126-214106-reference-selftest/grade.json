@@ -1,0 +1,68 @@
+{
+  "root": "results/20261126-214106-reference-selftest/workspace",
+  "plain_score": 100.0,
+  "weighted_score": 100.0,
+  "fully_solved": 10,
+  "tasks": {
+    "01": {
+      "passed": 37,
+      "total": 37,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "02": {
+      "passed": 32,
+      "total": 32,
+      "fails": [],
+      "seconds": 0.0
+    },
+    "03": {
+      "passed": 20,
+      "total": 20,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "04": {
+      "passed": 42,
+      "total": 42,
+      "fails": [],
+      "seconds": 0.0
+    },
+    "05": {
+      "passed": 29,
+      "total": 29,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "06": {
+      "passed": 19,
+      "total": 19,
+      "fails": [],
+      "seconds": 21.1
+    },
+    "07": {
+      "passed": 16,
+      "total": 16,
+      "fails": [],
+      "seconds": 2.3
+    },
+    "08": {
+      "passed": 26,
+      "total": 26,
+      "fails": [],
+      "seconds": 24.9
+    },
+    "09": {
+      "passed": 93,
+      "total": 93,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "10": {
+      "passed": 16,
+      "total": 16,
+      "fails": [],
+      "seconds": 5.6
+    }
+  }
+}

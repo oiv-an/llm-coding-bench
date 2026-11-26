@@ -1,0 +1,102 @@
+{
+  "root": "results/20261126-213548-glm-5.3/workspace",
+  "plain_score": 87.3,
+  "weighted_score": 85.4,
+  "fully_solved": 4,
+  "tasks": {
+    "01": {
+      "passed": 35,
+      "total": 37,
+      "fails": [
+        "name \"o'neil\": got \"O'Neil\", expected \"O'neil\"",
+        "csv quoting: got 'name,phone,email\\n\"Мария \"\"Маша\"\" Иванова\",+79000000003,\\n\"Смит, Джон\",+79000000002,j@s.com\\n', expected 'name,phone,email\\n\"Мария \"\"маша\"\" Иванова\",+79000000003,\\n\"Смит, Джон\",+79000000002,j@s.com\\n'"
+      ],
+      "seconds": 0.1
+    },
+    "02": {
+      "passed": 32,
+      "total": 32,
+      "fails": [],
+      "seconds": 0.0
+    },
+    "03": {
+      "passed": 20,
+      "total": 20,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "04": {
+      "passed": 41,
+      "total": 42,
+      "fails": [
+        "ValueError '1e5': no exception, returned 'Сто тысяч рублей 00 копеек'"
+      ],
+      "seconds": 0.0
+    },
+    "05": {
+      "passed": 29,
+      "total": 29,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "06": {
+      "passed": 2,
+      "total": 19,
+      "fails": [
+        "sample total: got 0, expected 160",
+        "sample bad_lines: got 166, expected 6",
+        "sample status_classes: got {'2xx': 0, '3xx': 0, '4xx': 0, '5xx': 0}, expected {'2xx': 104, '3xx': 11, '4xx': 16, '5xx': 19}",
+        "sample top_paths: got [], expected [['/api/items', 51], ['/api/orders', 27], ['/static/app.js', 26], ['/login', 21], ['/favicon.ico', 20]]",
+        "sample top_ips: got [], expected [['198.51.100.23', 38], ['203.0.113.7', 37], ['192.0.2.44', 31], ['203.0.113.99', 25], ['10.0.0.5', 19]]",
+        "sample bytes: got 0, expected 388868",
+        "sample error_rate: got 0.0, expected 0.2188",
+        "sample bursts: got [], expected [{'ip': '203.0.113.99', 'start': '2026-03-10T10:55:03Z', 'end': '2026-03-10T10:55:40Z', 'count': 5}, {'ip': '198.51.100.23', 'start': '2026-03-10T10:57:27Z', 'end': '2026-03-10T10:58:21Z', 'count': 5}, {'ip': '203.0.113.7', 'start': '2026-03-10T10:57:36Z', 'end': '2026-03-10T10:59:2",
+        "sample bursts w=30 t=4: got [], expected [{'ip': '203.0.113.99', 'start': '2026-03-10T10:55:23Z', 'end': '2026-03-10T10:55:40Z', 'count': 4}, {'ip': '192.0.2.250', 'start': '2026-03-10T11:00:00Z', 'end': '2026-03-10T11:00:58Z', 'count': 10}, {'ip': '198.51.100.23', 'start': '2026-03-10T11:08:45Z', 'end': '2026-03-10T11:09:",
+        "CLI with args: got [], expected [{'ip': '203.0.113.99', 'start': '2026-03-10T10:55:23Z', 'end': '2026-03-10T10:55:40Z', 'count': 4}, {'ip': '192.0.2.250', 'start': '2026-03-10T11:00:00Z', 'end': '2026-03-10T11:00:58Z', 'count': 10}, {'ip': '198.51.100.23', 'start': '2026-03-10T11:08:45Z', 'end': '2026-03-10T11:09:",
+        "bad lines and 1xx: got (0, 12, {'2xx': 0, '3xx': 0, '4xx': 0, '5xx': 0}, 0, [], 0.0), expected (3, 9, {'2xx': 1, '3xx': 0, '4xx': 0, '5xx': 1}, 20, [['/', 2], ['/a', 1]], 0.3333)",
+        "top ties: got ([], []), expected ([['a', 2], ['b', 2], ['c', 2], ['d', 1], ['e', 1]], [['/x', 2], ['/y', 2], ['/z', 2], ['/u', 1], ['/v', 1]])",
+        "burst inclusive window + tz + order: got [], expected [{'ip': '9.9.9.9', 'start': '2026-01-01T12:00:00Z', 'end': '2026-01-01T12:01:00Z', 'count': 5}]",
+        "burst merge and split: got [], expected [{'ip': '7.7.7.7', 'start': '2026-01-01T12:00:00Z', 'end': '2026-01-01T12:01:15Z', 'count': 7}, {'ip': '7.7.7.7', 'start': '2026-01-01T12:16:40Z', 'end': '2026-01-01T12:16:44Z', 'count': 5}, {'ip': '7.7.7.7', 'start': '2026-01-01T12:18:20Z', 'end': '2026-01-01T12:18:24Z', 'count': 5",
+        "burst tail not included: got [], expected [{'ip': 'x', 'start': '2026-01-01T12:00:00Z', 'end': '2026-01-01T12:00:03Z', 'count': 4}]",
+        "burst same second, window 0, sort: got [], expected [('c', 3), ('a', 3), ('b', 3)]",
+        "large streamed input: total 0"
+      ],
+      "seconds": 3.5
+    },
+    "07": {
+      "passed": 14,
+      "total": 16,
+      "fails": [
+        "t_ids_after_undo_add: got ['Added #2'], expected ['Added #3']",
+        "t_errors: exit 2 for ('done', 'abc')"
+      ],
+      "seconds": 3.2
+    },
+    "08": {
+      "passed": 26,
+      "total": 26,
+      "fails": [],
+      "seconds": 16.5
+    },
+    "09": {
+      "passed": 89,
+      "total": 93,
+      "fails": [
+        "prog 'print --3': got ['Error: SyntaxError (line 1)'], expected ['3']",
+        "prog 'print not 0; print not 5; print not not 7': got ['Error: SyntaxError (line 1)'], expected ['1', '0', '1']",
+        "prog 'print 1 2': got ['1'], expected ['Error: SyntaxError (line 1)']",
+        "deep nesting: RecursionError: maximum recursion depth exceeded"
+      ],
+      "seconds": 0.1
+    },
+    "10": {
+      "passed": 14,
+      "total": 16,
+      "fails": [
+        "t_delete_in_tx_returns: got [False, False, False, 2, 1], expected [True, False, True, 2, 1]",
+        "t_truncate_everywhere: cut at 1/16570: write after recovery lost or corrupted"
+      ],
+      "seconds": 6.0
+    }
+  }
+}

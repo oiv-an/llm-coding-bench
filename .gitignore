@@ -1,0 +1,9 @@
+.bench.env
+__pycache__/
+*.pyc
+.DS_Store
+.lh/
+.history/
+.vscode/
+.ivol/
+.idea/

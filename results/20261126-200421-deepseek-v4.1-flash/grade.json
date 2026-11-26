@@ -1,0 +1,85 @@
+{
+  "root": "results/20261126-200421-deepseek-v4.1-flash/workspace",
+  "plain_score": 96.9,
+  "weighted_score": 95.5,
+  "fully_solved": 6,
+  "tasks": {
+    "01": {
+      "passed": 37,
+      "total": 37,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "02": {
+      "passed": 32,
+      "total": 32,
+      "fails": [],
+      "seconds": 0.0
+    },
+    "03": {
+      "passed": 20,
+      "total": 20,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "04": {
+      "passed": 41,
+      "total": 42,
+      "fails": [
+        "ValueError '1e5': no exception, returned 'Сто тысяч рублей 00 копеек'"
+      ],
+      "seconds": 0.0
+    },
+    "05": {
+      "passed": 29,
+      "total": 29,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "06": {
+      "passed": 19,
+      "total": 19,
+      "fails": [],
+      "seconds": 10.1
+    },
+    "07": {
+      "passed": 14,
+      "total": 16,
+      "fails": [
+        "t_ids_after_undo_add: got ['Added #2'], expected ['Added #3']",
+        "t_errors: exit 2 for ('done', 'abc')"
+      ],
+      "seconds": 2.8
+    },
+    "08": {
+      "passed": 26,
+      "total": 26,
+      "fails": [],
+      "seconds": 11.5
+    },
+    "09": {
+      "passed": 84,
+      "total": 93,
+      "fails": [
+        "prog 'print --3': got ['Error: SyntaxError (line 1)'], expected ['3']",
+        "prog 'fn d(n) = if n == 0 then 0 else 1 + d(n - 1)\\nprint d(200)': got ['200'], expected ['Error: RecursionError (line 2)']",
+        "prog 'print 1\\nprint (1 + 2': UnboundLocalError: cannot access local variable 'tokens' where it is not associated with a value",
+        "prog 'print 1\\n\\n\\nprint 2 $ 3': UnboundLocalError: cannot access local variable 'tokens' where it is not associated with a value",
+        "prog 'print .5': UnboundLocalError: cannot access local variable 'tokens' where it is not associated with a value",
+        "prog 'print 5.': UnboundLocalError: cannot access local variable 'tokens' where it is not associated with a value",
+        "prog 'print 1 2': got ['1'], expected ['Error: SyntaxError (line 1)']",
+        "prog 'print 1\\nprint (1 +\\n\\n 2': UnboundLocalError: cannot access local variable 'tokens' where it is not associated with a value",
+        "prog 'print 1)': UnboundLocalError: cannot access local variable 'tokens' where it is not associated with a value"
+      ],
+      "seconds": 0.1
+    },
+    "10": {
+      "passed": 15,
+      "total": 16,
+      "fails": [
+        "t_truncate_everywhere: cut at 1/11719: write after recovery lost or corrupted"
+      ],
+      "seconds": 5.1
+    }
+  }
+}

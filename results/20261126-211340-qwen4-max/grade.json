@@ -1,0 +1,80 @@
+{
+  "root": "results/20261126-211340-qwen4-max/workspace",
+  "plain_score": 96.4,
+  "weighted_score": 95.1,
+  "fully_solved": 7,
+  "tasks": {
+    "01": {
+      "passed": 37,
+      "total": 37,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "02": {
+      "passed": 32,
+      "total": 32,
+      "fails": [],
+      "seconds": 0.0
+    },
+    "03": {
+      "passed": 20,
+      "total": 20,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "04": {
+      "passed": 41,
+      "total": 42,
+      "fails": [
+        "ValueError '1e5': no exception, returned 'Сто тысяч рублей 00 копеек'"
+      ],
+      "seconds": 0.0
+    },
+    "05": {
+      "passed": 29,
+      "total": 29,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "06": {
+      "passed": 19,
+      "total": 19,
+      "fails": [],
+      "seconds": 8.9
+    },
+    "07": {
+      "passed": 15,
+      "total": 16,
+      "fails": [
+        "t_errors: exit 2 for ('done', 'abc')"
+      ],
+      "seconds": 2.8
+    },
+    "08": {
+      "passed": 19,
+      "total": 26,
+      "fails": [
+        "random small vs brute #3: got (7, 3), expected (7, 2)",
+        "random medium #0: got (3, 2), expected (3, 1)",
+        "random max size #0: got (41, 2), expected (41, 1)",
+        "random max size #1: got (28, 2), expected (28, 1)",
+        "random max size #2: got (28, 2), expected (28, 1)",
+        "random max size #3: got (56, 2), expected (56, 1)",
+        "max size uniform: got (21, 2), expected (21, 1)"
+      ],
+      "seconds": 12.1
+    },
+    "09": {
+      "passed": 93,
+      "total": 93,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "10": {
+      "passed": 16,
+      "total": 16,
+      "fails": [],
+      "seconds": 5.1
+    }
+  }
+}
