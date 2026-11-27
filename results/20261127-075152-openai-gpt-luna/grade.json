@@ -1,0 +1,74 @@
+{
+  "root": "results/20261127-075152-openai-gpt-luna/workspace",
+  "plain_score": 99.3,
+  "weighted_score": 99.1,
+  "fully_solved": 7,
+  "tasks": {
+    "01": {
+      "passed": 37,
+      "total": 37,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "02": {
+      "passed": 32,
+      "total": 32,
+      "fails": [],
+      "seconds": 0.0
+    },
+    "03": {
+      "passed": 20,
+      "total": 20,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "04": {
+      "passed": 41,
+      "total": 42,
+      "fails": [
+        "ValueError '1e5': no exception, returned 'Сто тысяч рублей 00 копеек'"
+      ],
+      "seconds": 0.0
+    },
+    "05": {
+      "passed": 29,
+      "total": 29,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "06": {
+      "passed": 19,
+      "total": 19,
+      "fails": [],
+      "seconds": 26.0
+    },
+    "07": {
+      "passed": 16,
+      "total": 16,
+      "fails": [],
+      "seconds": 3.3
+    },
+    "08": {
+      "passed": 25,
+      "total": 26,
+      "fails": [
+        "max size uniform: AssertionError: too slow: > 10.0s"
+      ],
+      "seconds": 34.3
+    },
+    "09": {
+      "passed": 92,
+      "total": 93,
+      "fails": [
+        "deep nesting: got ['Error: SyntaxError (line 1)'], expected ['1']"
+      ],
+      "seconds": 0.1
+    },
+    "10": {
+      "passed": 16,
+      "total": 16,
+      "fails": [],
+      "seconds": 40.1
+    }
+  }
+}

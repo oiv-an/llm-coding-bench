@@ -1,0 +1,43 @@
+{
+  "days": [
+    {
+      "date": "2026-03-01",
+      "orders": 2,
+      "revenue": "0.50",
+      "refunds": "0.00"
+    },
+    {
+      "date": "2026-03-02",
+      "orders": 2,
+      "revenue": "1763.88",
+      "refunds": "5005.50"
+    },
+    {
+      "date": "2026-03-03",
+      "orders": 1,
+      "revenue": "875.44",
+      "refunds": "0.00"
+    }
+  ],
+  "total_revenue": "2639.82",
+  "total_refunds": "5005.50",
+  "net": "-2365.68",
+  "top_customers": [
+    {
+      "customer": "иванов",
+      "net": "1671.11"
+    },
+    {
+      "customer": "кузнецова",
+      "net": "875.44"
+    },
+    {
+      "customer": "смирнов",
+      "net": "93.27"
+    }
+  ],
+  "skipped": [
+    "A-5",
+    "A-9"
+  ]
+}
