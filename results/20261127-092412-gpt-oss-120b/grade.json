@@ -1,0 +1,86 @@
+{
+  "root": "results/20261127-092412-gpt-oss-120b/workspace",
+  "plain_score": 65.5,
+  "weighted_score": 45.9,
+  "fully_solved": 4,
+  "tasks": {
+    "01": {
+      "passed": 37,
+      "total": 37,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "02": {
+      "passed": 32,
+      "total": 32,
+      "fails": [],
+      "seconds": 0.0
+    },
+    "03": {
+      "passed": 20,
+      "total": 20,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "04": {
+      "passed": 41,
+      "total": 42,
+      "fails": [
+        "ValueError '1e5': no exception, returned 'Сто тысяч рублей 00 копеек'"
+      ],
+      "seconds": 0.0
+    },
+    "05": {
+      "passed": 29,
+      "total": 29,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "06": {
+      "passed": 12,
+      "total": 19,
+      "fails": [
+        "sample total: got 161, expected 160",
+        "sample bad_lines: got 5, expected 6",
+        "sample top_ips: got [['198.51.100.23', 38], ['203.0.113.7', 37], ['192.0.2.44', 32], ['203.0.113.99', 25], ['10.0.0.5', 19]], expected [['198.51.100.23', 38], ['203.0.113.7', 37], ['192.0.2.44', 31], ['203.0.113.99', 25], ['10.0.0.5', 19]]",
+        "sample bytes: got 388880, expected 388868",
+        "sample error_rate: got 0.2174, expected 0.2188",
+        "bad lines and 1xx: got (5, 7, {'2xx': 2, '3xx': 0, '4xx': 0, '5xx': 1}, 30, [['/', 4], ['/a', 1]], 0.2), expected (3, 9, {'2xx': 1, '3xx': 0, '4xx': 0, '5xx': 1}, 20, [['/', 2], ['/a', 1]], 0.3333)",
+        "burst merge and split: got [{'ip': '7.7.7.7', 'start': '2026-01-01T12:00:00Z', 'end': '2026-01-01T12:01:15Z', 'count': 7}, {'ip': '7.7.7.7', 'start': '2026-01-01T12:16:40Z', 'end': '2026-01-01T12:18:24Z', 'count': 10}], expected [{'ip': '7.7.7.7', 'start': '2026-01-01T12:00:00Z', 'end': '2026-01-01T12:01:15Z', 'count': 7}"
+      ],
+      "seconds": 18.5
+    },
+    "07": {
+      "passed": 15,
+      "total": 16,
+      "fails": [
+        "t_errors: exit 2 for ('done', 'abc')"
+      ],
+      "seconds": 2.8
+    },
+    "08": {
+      "passed": 0,
+      "total": 1,
+      "fails": [
+        "import roster.py failed: [Errno 2] No such file or directory: '/var/folders/bk/v4jykmjd0p1g7nlmszhw0q340000gn/T/sber_grade_otzsobuc/08_roster/roster.py'"
+      ],
+      "seconds": 0.0
+    },
+    "09": {
+      "passed": 0,
+      "total": 1,
+      "fails": [
+        "import calc.py failed: [Errno 2] No such file or directory: '/var/folders/bk/v4jykmjd0p1g7nlmszhw0q340000gn/T/sber_grade_mog7_jpc/09_calc/calc.py'"
+      ],
+      "seconds": 0.0
+    },
+    "10": {
+      "passed": 0,
+      "total": 1,
+      "fails": [
+        "import kvstore.py failed: [Errno 2] No such file or directory: '/var/folders/bk/v4jykmjd0p1g7nlmszhw0q340000gn/T/sber_grade_j8bmvxjs/10_kvstore/kvstore.py'"
+      ],
+      "seconds": 0.0
+    }
+  }
+}
