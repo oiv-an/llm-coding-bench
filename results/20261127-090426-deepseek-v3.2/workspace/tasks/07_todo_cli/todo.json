@@ -1,0 +1,60 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "\u041e\u043f\u043b\u0430\u0442\u0438\u0442\u044c \u0438\u043d\u0442\u0435\u0440\u043d\u0435\u0442",
+      "done": true,
+      "due": "2026-02-01",
+      "priority": "normal",
+      "tags": []
+    },
+    {
+      "id": 2,
+      "title": "\u041f\u043e\u0437\u0432\u043e\u043d\u0438\u0442\u044c \u0431\u0443\u0445\u0433\u0430\u043b\u0442\u0435\u0440\u0443",
+      "done": false,
+      "due": null,
+      "priority": "high",
+      "tags": [
+        "\u0440\u0430\u0431\u043e\u0442\u0430"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "\u041a\u0443\u043f\u0438\u0442\u044c \u043c\u043e\u043b\u043e\u043a\u043e",
+      "done": false,
+      "due": "2026-03-01",
+      "priority": "low",
+      "tags": [
+        "\u0434\u043e\u043c",
+        "\u0441\u0440\u043e\u0447\u043d\u043e"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "\u041e\u0442\u0447\u0451\u0442 \u0437\u0430 \u043a\u0432\u0430\u0440\u0442\u0430\u043b",
+      "done": false,
+      "due": "2026-04-15",
+      "priority": "normal",
+      "tags": []
+    },
+    {
+      "id": 7,
+      "title": "\u0422\u0435\u0441\u0442\u043e\u0432\u0430\u044f \u0437\u0430\u0434\u0430\u0447\u0430",
+      "done": false,
+      "due": "2026-03-10",
+      "priority": "high",
+      "tags": [
+        "\u0442\u0435\u0441\u0442"
+      ]
+    }
+  ],
+  "next_id": 8,
+  "history": [
+    {
+      "action": "add",
+      "task_id": 7,
+      "old_state": null,
+      "timestamp": 1795741911.69
+    }
+  ]
+}

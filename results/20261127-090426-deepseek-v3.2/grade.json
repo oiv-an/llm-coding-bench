@@ -1,0 +1,93 @@
+{
+  "root": "results/20261127-090426-deepseek-v3.2/workspace",
+  "plain_score": 86.9,
+  "weighted_score": 77.5,
+  "fully_solved": 5,
+  "tasks": {
+    "01": {
+      "passed": 37,
+      "total": 37,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "02": {
+      "passed": 32,
+      "total": 32,
+      "fails": [],
+      "seconds": 0.0
+    },
+    "03": {
+      "passed": 20,
+      "total": 20,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "04": {
+      "passed": 41,
+      "total": 42,
+      "fails": [
+        "value Decimal('999999999999.994'): ValueError: Сумма вне допустимого диапазона"
+      ],
+      "seconds": 0.1
+    },
+    "05": {
+      "passed": 29,
+      "total": 29,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "06": {
+      "passed": 18,
+      "total": 19,
+      "fails": [
+        "bad lines and 1xx: got (4, 8, {'2xx': 2, '3xx': 0, '4xx': 0, '5xx': 1}, 20, [['/', 3], ['/a', 1]], 0.25), expected (3, 9, {'2xx': 1, '3xx': 0, '4xx': 0, '5xx': 1}, 20, [['/', 2], ['/a', 1]], 0.3333)"
+      ],
+      "seconds": 17.7
+    },
+    "07": {
+      "passed": 15,
+      "total": 16,
+      "fails": [
+        "t_errors: file changed by failed ('edit', '2', '--due', '2026-13-01')"
+      ],
+      "seconds": 2.8
+    },
+    "08": {
+      "passed": 26,
+      "total": 26,
+      "fails": [],
+      "seconds": 14.8
+    },
+    "09": {
+      "passed": 77,
+      "total": 93,
+      "fails": [
+        "demo program: got ['Error: SyntaxError (line 19)'], expected ['13/2', '-3/4', '512', '-4', '1/8', '2', '-2', '25', '610', '6', '1', '1', '0', '0', '25/2', '2', '10', '199', 'Error: NameError (line 39)']",
+        "CLI demo: got ['Error: SyntaxError (line 19)'], expected ['13/2', '-3/4', '512', '-4', '1/8', '2', '-2', '25', '610', '6', '1', '1', '0', '0', '25/2', '2', '10', '199', 'Error: NameError (line 39)']",
+        "readme example: got ['5/2', '-4', '2432902008176640000', 'Error: ZeroDivisionError (line 1)'], expected ['5/2', '-4', '2432902008176640000', 'Error: ZeroDivisionError (line 6)']",
+        "prog 'fn d(n) = if n == 0 then 0 else 1 + d(n - 1)\\nprint d(200)': got ['Error: RecursionError (line 1)'], expected ['Error: RecursionError (line 2)']",
+        "prog 'print (1 +\\n 2\\n +\\n 3)': got ['Error: SyntaxError (line 1)'], expected ['6']",
+        "prog 'print min(1,\\n 2)': got ['Error: SyntaxError (line 1)'], expected ['1']",
+        "prog 'print 1\\nprint y\\nprint 2': got ['1', 'Error: NameError (line 1)'], expected ['1', 'Error: NameError (line 2)']",
+        "prog 'print 0 ^ -1': ZeroDivisionError: Fraction(1, 0)",
+        "prog 'fn f(a, b) = a\\nprint f(1)': got ['Error: TypeError (line 1)'], expected ['Error: TypeError (line 2)']",
+        "prog 'print 1\\nprint (1 +\\n 2 +\\n x)\\nprint 2': got ['Error: SyntaxError (line 2)'], expected ['1', 'Error: NameError (line 2)']",
+        "prog 'fn f(x) = g(x)\\nlet z = 0\\nprint f(1)': got ['Error: NameError (line 1)'], expected ['Error: NameError (line 3)']",
+        "prog 'fn f(x) = x\\nprint f(1 / 0)': got ['Error: ZeroDivisionError (line 1)'], expected ['Error: ZeroDivisionError (line 2)']",
+        "prog 'print 1\\nprint 1 < 2 < 3': got ['1', '1'], expected ['Error: SyntaxError (line 2)']",
+        "prog 'print 5.': ValueError: invalid literal for int() with base 10: ''",
+        "prog 'print 1\\nprint (1 +\\n\\n 2': got ['Error: SyntaxError (line 2)'], expected ['Error: SyntaxError (line 4)']",
+        "deep nesting: RecursionError: maximum recursion depth exceeded"
+      ],
+      "seconds": 0.1
+    },
+    "10": {
+      "passed": 0,
+      "total": 1,
+      "fails": [
+        "import kvstore.py failed: [Errno 2] No such file or directory: '/var/folders/bk/v4jykmjd0p1g7nlmszhw0q340000gn/T/sber_grade_qva9sfii/10_kvstore/kvstore.py'"
+      ],
+      "seconds": 0.0
+    }
+  }
+}
