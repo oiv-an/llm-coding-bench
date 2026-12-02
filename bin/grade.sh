@@ -1,13 +1,24 @@
 #!/usr/bin/env bash
 # Archive what the model produced, run hidden tests, update README leaderboard, reset workspace.
-# Usage: bin/grade.sh <model-label>        e.g. bin/grade.sh deepseek-v4.1-flash
-#        bin/grade.sh <model-label> --keep (do not reset the workspace afterwards)
+# Usage: bin/grade.sh <model-label> [--ws N] [--keep]
+#        e.g. bin/grade.sh deepseek-v4.1-flash --ws 2
+#        --ws N  grade workspaces/wsN (default: ws1 / .bench.env)
+#        --keep  do not reset the workspace afterwards
+# Grade one workspace at a time: parallel grading can trip task 08 time limits.
 set -euo pipefail
-source "$(dirname "$0")/common.sh"
 
-LABEL="${1:?usage: bin/grade.sh <model-label> [--keep]}"
-KEEP="${2:-}"
+LABEL=""
+KEEP=""
+while [[ $# -gt 0 ]]; do
+  case "$1" in
+    --keep) KEEP="--keep"; shift ;;
+    --ws) BENCH_WS="${2:?--ws needs a number}"; shift 2 ;;
+    *) LABEL="$1"; shift ;;
+  esac
+done
+: "${LABEL:?usage: bin/grade.sh <model-label> [--ws N] [--keep]}"
 LABEL="${LABEL//[^A-Za-z0-9._-]/_}"
+source "$(dirname "$0")/common.sh"
 
 if [[ ! -f "$BENCH_WORKSPACE/TASKS.md" ]]; then
   echo "ERROR: $BENCH_WORKSPACE does not look like a bench workspace (no TASKS.md). Run bin/prepare.sh first." >&2
