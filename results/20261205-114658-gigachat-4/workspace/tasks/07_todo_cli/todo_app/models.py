@@ -1,12 +1,9 @@
 from datetime import datetime
 
 PRIORITIES = ["low", "normal", "high"]
-PRIORITY_ORDER = {"high": 0, "normal": 1, "low": 2}
 
 
 def parse_date(s):
-    if s is None:
-        return None
     try:
         datetime.strptime(s, "%Y-%m-%d")
     except ValueError:
@@ -30,8 +27,8 @@ def format_task(t):
     line = f"#{t['id']} [{mark}] {t['title']}"
     if t.get("due"):
         line += f" due:{t['due']}"
-    if t.get("priority") and t["priority"] != "normal":
+    if t["priority"] != "normal":
         line += f" !{t['priority']}"
-    for tag in t.get("tags", []):
+    for tag in t["tags"]:
         line += f" #{tag}"
     return line

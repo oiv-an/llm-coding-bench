@@ -1,0 +1,134 @@
+{
+  "root": "results/20261205-114658-gigachat-4/workspace",
+  "plain_score": 86.7,
+  "weighted_score": 79.4,
+  "fully_solved": 3,
+  "tasks": {
+    "01": {
+      "passed": 37,
+      "total": 37,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "02": {
+      "passed": 32,
+      "total": 32,
+      "fails": [],
+      "seconds": 0.0
+    },
+    "03": {
+      "passed": 20,
+      "total": 20,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "04": {
+      "passed": 40,
+      "total": 42,
+      "fails": [
+        "value Decimal('999999999999.994'): ValueError: out of range",
+        "ValueError '1e5': no exception, returned 'Сто тысяч рублей 00 копеек'"
+      ],
+      "seconds": 0.0
+    },
+    "05": {
+      "passed": 28,
+      "total": 29,
+      "fails": [
+        "zero priced lines: DivisionByZeroError Division by zero"
+      ],
+      "seconds": 0.1
+    },
+    "06": {
+      "passed": 18,
+      "total": 19,
+      "fails": [
+        "bad lines and 1xx: got (4, 8, {'2xx': 2, '3xx': 0, '4xx': 0, '5xx': 1}, 20, [['/', 3], ['/a', 1]], 0.25), expected (3, 9, {'2xx': 1, '3xx': 0, '4xx': 0, '5xx': 1}, 20, [['/', 2], ['/a', 1]], 0.3333)"
+      ],
+      "seconds": 21.5
+    },
+    "07": {
+      "passed": 14,
+      "total": 16,
+      "fails": [
+        "t_sort: got (['#2 [ ] Позвонить бухгалтеру !high #работа', '#7 [ ] z due:2026-01-01', '#5 [ ] Купить молоко due:2026-03-01 !low #дом #срочно', '#6 [ ] Отчёт за квартал due:2026-04-15'], ['#2 [ ] Позвонить бухгалтеру !high #работа', '#6 [ ] Отчёт за квартал due:2026-04-15', '#7 [ ] z due:2026-01-01', '#5 [ ]",
+        "t_errors: exit 2 for ('done', 'abc')"
+      ],
+      "seconds": 2.8
+    },
+    "08": {
+      "passed": 19,
+      "total": 26,
+      "fails": [
+        "min too large: got ['A', 'B', 'A'], expected None",
+        "random small vs brute #4: P2 has 0 shifts",
+        "random max size #0: AssertionError: too slow: > 10.0s",
+        "random max size #1: AssertionError: too slow: > 10.0s",
+        "random max size #2: AssertionError: too slow: > 10.0s",
+        "random max size #3: AssertionError: skipped: solve already timed out 3 times",
+        "max size uniform: AssertionError: skipped: solve already timed out 3 times"
+      ],
+      "seconds": 36.8
+    },
+    "09": {
+      "passed": 53,
+      "total": 93,
+      "fails": [
+        "demo program: got ['Error: SyntaxError (line 11)'], expected ['13/2', '-3/4', '512', '-4', '1/8', '2', '-2', '25', '610', '6', '1', '1', '0', '0', '25/2', '2', '10', '199', 'Error: NameError (line 39)']",
+        "CLI demo: got ['Error: SyntaxError (line 11)'], expected ['13/2', '-3/4', '512', '-4', '1/8', '2', '-2', '25', '610', '6', '1', '1', '0', '0', '25/2', '2', '10', '199', 'Error: NameError (line 39)']",
+        "readme example: got ['Error: SyntaxError (line 4)'], expected ['5/2', '-4', '2432902008176640000', 'Error: ZeroDivisionError (line 6)']",
+        "prog 'print (1 + 2) * 3': got ['Error: SyntaxError (line 1)'], expected ['9']",
+        "prog 'print (2^3)^2': got ['Error: SyntaxError (line 1)'], expected ['64']",
+        "prog 'print -2^2': got ['4'], expected ['-4']",
+        "prog 'print (-2)^2': got ['Error: SyntaxError (line 1)'], expected ['4']",
+        "prog 'print (1/2)^-3': got ['Error: SyntaxError (line 1)'], expected ['8']",
+        "prog 'print not 0; print not 5; print not not 7': got ['Error: SyntaxError (line 1)'], expected ['1', '0', '1']",
+        "prog 'print (1 or 0) and 0': got ['Error: SyntaxError (line 1)'], expected ['0']",
+        "prog 'print (if 1 then 2 else 3) * 10': got ['Error: SyntaxError (line 1)'], expected ['20']",
+        "prog 'print 1 + (if 1 then 1 else 2)': got ['Error: SyntaxError (line 1)'], expected ['2']",
+        "prog 'print abs(-5/3); print min(3, 1/2, 2); print max(-1, -2)': got ['Error: SyntaxError (line 1)'], expected ['5/3', '1/2', '-1']",
+        "prog 'fn abs(x) = 42\\nprint abs(-1)': got ['Error: SyntaxError (line 1)'], expected ['42']",
+        "prog 'fn f() = 7\\nprint f()': got ['Error: SyntaxError (line 1)'], expected ['7']",
+        "prog 'fn f(x) = x\\nfn f(x) = x * 2\\nprint f(3)': got ['Error: SyntaxError (line 1)'], expected ['6']",
+        "prog 'let x = 1\\nfn f(x) = x + 100\\nprint f(5)\\nprint x': got ['Error: SyntaxError (line 2)'], expected ['105', '1']",
+        "prog 'let g = 1\\nfn f() = g\\nprint f()\\ng = 2\\nprint f()\\nlet g = 3\\npri': got ['Error: SyntaxError (line 2)'], expected ['1', '2', '3']",
+        "prog 'let f = 5\\nfn f(x) = x + f\\nprint f(1)': got ['Error: SyntaxError (line 2)'], expected ['6']",
+        "prog 'fn ack(m, n) = if m == 0 then n + 1 else if n == 0 then ack(': got ['Error: SyntaxError (line 1)'], expected ['9']",
+        "prog 'fn d(n) = if n == 0 then 0 else 1 + d(n - 1)\\nprint d(200)': got ['Error: SyntaxError (line 1)'], expected ['Error: RecursionError (line 2)']",
+        "prog 'fn d(n) = if n == 0 then 0 else 1 + d(n - 1)\\nprint d(199)\\npr': got ['Error: SyntaxError (line 1)'], expected ['199', '1']",
+        "prog 'print (2/3) ^ 3': got ['Error: SyntaxError (line 1)'], expected ['8/27']",
+        "prog 'print (1 +\\n 2\\n +\\n 3)': got ['Error: SyntaxError (line 4)'], expected ['6']",
+        "prog 'print min(1,\\n 2)': got ['Error: SyntaxError (line 2)'], expected ['1']",
+        "prog '5 + 5\\nprint 1': got ['Error: SyntaxError (line 1)'], expected ['1']",
+        "prog 'print 1\\nprint y\\nprint 2': got ['1', 'Error: NameError (line 1)'], expected ['1', 'Error: NameError (line 2)']",
+        "prog 'print f(1)\\nfn f(x) = x': got ['Error: SyntaxError (line 1)'], expected ['Error: NameError (line 1)']",
+        "prog 'print 2 ^ (1/2)': got ['Error: SyntaxError (line 1)'], expected ['Error: TypeError (line 1)']",
+        "prog 'fn f(a, b) = a\\nprint f(1)': got ['Error: SyntaxError (line 1)'], expected ['Error: TypeError (line 2)']",
+        "prog 'print abs(1, 2)': got ['Error: SyntaxError (line 1)'], expected ['Error: TypeError (line 1)']",
+        "prog 'print min()': got ['Error: SyntaxError (line 1)'], expected ['Error: TypeError (line 1)']",
+        "prog 'print nope(1)': got ['Error: SyntaxError (line 1)'], expected ['Error: NameError (line 1)']",
+        "prog 'print 1\\nprint (1 +\\n 2 +\\n x)\\nprint 2': got ['Error: SyntaxError (line 4)'], expected ['1', 'Error: NameError (line 2)']",
+        "prog 'fn f(x) = g(x)\\nlet z = 0\\nprint f(1)': got ['Error: SyntaxError (line 1)'], expected ['Error: NameError (line 3)']",
+        "prog 'fn f(x) = x\\nprint f(1 / 0)': got ['Error: SyntaxError (line 1)'], expected ['Error: ZeroDivisionError (line 2)']",
+        "prog 'print 1\\nprint 1 < 2 < 3': got ['1', '1'], expected ['Error: SyntaxError (line 2)']",
+        "prog 'print 5.': got ['5'], expected ['Error: SyntaxError (line 1)']",
+        "prog 'print 1\\nprint 2\\nprint 1 +\\n': got ['Error: SyntaxError (line 4)'], expected ['Error: SyntaxError (line 3)']",
+        "deep nesting: got ['Error: SyntaxError (line 1)'], expected ['1']"
+      ],
+      "seconds": 0.1
+    },
+    "10": {
+      "passed": 10,
+      "total": 16,
+      "fails": [
+        "t_tx_nested: got ((None, None, 3, ['c']), (None, 3, ['c']), {'c': 3, 'd': 4}, {'a': 1, 'b': 2}, {'c': 3, 'd': 4}, {'a': 1, 'b': 2}), expected ((None, None, 3, ['c']), (10, None, ['a']), {'a': 10, 'd': 4}, {'a': 1, 'b': 2}, {'a': 10, 'd': 4}, {'a': 10, 'd': 4})",
+        "t_delete_in_tx_returns: got [True, False, True, None, None], expected [True, False, True, 2, 1]",
+        "t_persist_many: got {'k0': [2891, {'n': 2891}], 'k10': 418.14285714285717, 'k102': 2900, 'k103': 2380, 'k104': 2976, 'k107': None, 'k108': 2585, 'k11': None, 'k110': [2946, {'n': 2946}], 'k111': [2664, {'n': 2664}], 'k112': None, 'k113': [2772, {'n': 2772}], 'k114': 424.85714285714283, 'k115': 411.14285714285717, '",
+        "t_truncate_everywhere: cut at 1/2386: write after recovery lost or corrupted",
+        "t_garbage_tail: wrong state with garbage b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+        "t_kill_during_tx_commit: partial or lost transaction: [] acked=2609"
+      ],
+      "seconds": 4.1
+    }
+  }
+}
