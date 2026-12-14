@@ -21,7 +21,9 @@ Owner workflow: he runs a model in the workspace folder, then says "провер
 1. Ask/derive which workspace (ws number) if several are in use; read the model name from
    `workspaces/wsN/REPORT.md` if the owner did not give an exact one.
 2. `bin/grade.sh <label> --ws N` (label: lowercase, Latin, e.g. `kimi-k3`, `glm-5.3`). Wrap in a timeout
-   (~5 min). It archives, grades, updates README table + results/LEADERBOARD.md, resets workspace.
+   (~5 min). It archives, grades, updates README table + `results/LEADERBOARD.md`, renders a Retina PNG
+   screenshot of the leaderboard to `results/LEADERBOARD.png` (`eval/grader/render_image.py --highlight <label>`),
+   and resets workspace. Attach `--photo results/LEADERBOARD.png` when publishing `@ivol_devlog` posts.
 3. Leak check: newest chat history in `workspaces/wsN/.ivol/tasks/*/api_conversation_history.json`
    must not mention `llm-coding-bench`, `eval/`, `SBER_EVAL`.
 4. Remove any absolute paths from the new `results/*/workspace` (e.g. a model-created
