@@ -94,25 +94,25 @@ def build_html(models, stage, highlight=None):
     width: fit-content;
   }}
   #wrap {{
-    padding: 28px 32px;
+    padding: 16px 18px;
     background: radial-gradient(120% 120% at 0% 0%, #131b2e 0%, #0b0f17 65%);
     width: fit-content;
   }}
   .card {{
     background: #111723;
-    border: 1px solid #232e42;
+    border: 1px solid #28354c;
     border-radius: 14px;
-    padding: 22px 26px 20px;
-    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+    padding: 20px 22px 18px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
   }}
   .header {{
     display: flex;
     align-items: baseline;
     justify-content: space-between;
-    gap: 24px;
-    margin-bottom: 16px;
-    padding-bottom: 14px;
-    border-bottom: 1px solid #1e2738;
+    gap: 20px;
+    margin-bottom: 14px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #222d40;
   }}
   .title-wrap {{
     display: flex;
@@ -120,82 +120,82 @@ def build_html(models, stage, highlight=None):
     gap: 12px;
   }}
   .title {{
-    font-size: 20px;
+    font-size: 21px;
     font-weight: 700;
     letter-spacing: -0.02em;
-    color: #f0f6fc;
+    color: #f8fafc;
   }}
   .pill {{
-    font-size: 12px;
+    font-size: 12.5px;
     font-weight: 600;
     color: #7dd3fc;
-    background: rgba(56, 189, 248, 0.12);
-    border: 1px solid rgba(56, 189, 248, 0.28);
+    background: rgba(56, 189, 248, 0.14);
+    border: 1px solid rgba(56, 189, 248, 0.32);
     padding: 3px 10px;
     border-radius: 999px;
   }}
   .meta {{
-    font-size: 12.5px;
-    color: #8b9bb4;
+    font-size: 13px;
+    color: #9fb0c9;
     font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
   }}
   table {{
     border-collapse: collapse;
-    font-size: 13.5px;
+    font-size: 14.5px;
     font-variant-numeric: tabular-nums;
   }}
   thead th {{
     text-align: left;
     font-size: 11.5px;
-    font-weight: 600;
+    font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.04em;
-    color: #8b9bb4;
-    padding: 8px 10px 10px;
-    border-bottom: 1px solid #253147;
+    color: #9fb0c9;
+    padding: 7px 8px 9px;
+    border-bottom: 1px solid #2a3852;
     white-space: nowrap;
   }}
   thead th.num {{ text-align: right; }}
-  thead th.task {{ text-align: center; min-width: 40px; padding-left: 6px; padding-right: 6px; }}
+  thead th.task {{ text-align: center; min-width: 38px; padding-left: 5px; padding-right: 5px; }}
   tbody tr {{
-    border-bottom: 1px solid #1a2232;
+    border-bottom: 1px solid #1c2536;
   }}
   tbody tr:nth-child(even) {{
-    background: rgba(255, 255, 255, 0.015);
+    background: rgba(255, 255, 255, 0.02);
   }}
   tbody tr:last-child {{
     border-bottom: none;
   }}
   tbody tr.row-hi {{
-    background: rgba(56, 189, 248, 0.11) !important;
+    background: rgba(56, 189, 248, 0.14) !important;
     box-shadow: inset 3px 0 0 #38bdf8;
   }}
   td {{
-    padding: 8px 10px;
+    padding: 8px 8px;
     white-space: nowrap;
   }}
   td.rank {{
     font-weight: 700;
-    color: #7c8aa5;
+    color: #94a3b8;
     text-align: right;
-    width: 30px;
-    padding-right: 12px;
+    width: 28px;
+    padding-right: 10px;
   }}
   td.rank-1 {{ color: #fbbf24; }}
-  td.rank-2 {{ color: #cbd5e1; }}
-  td.rank-3 {{ color: #d97706; }}
+  td.rank-2 {{ color: #e2e8f0; }}
+  td.rank-3 {{ color: #f59e0b; }}
   td.model {{
     font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
     font-weight: 600;
-    color: #f0f6fc;
-    padding-right: 18px;
+    color: #f8fafc;
+    padding-right: 14px;
   }}
   .badge-new {{
     display: inline-block;
     margin-left: 8px;
-    padding: 1px 6px;
-    font-size: 10px;
-    font-weight: 700;
+    padding: 2px 6px;
+    font-size: 10.5px;
+    font-weight: 800;
     color: #082f49;
     background: #38bdf8;
     border-radius: 4px;
@@ -207,50 +207,52 @@ def build_html(models, stage, highlight=None):
   }}
   td.weighted {{
     font-weight: 700;
-    font-size: 14px;
-    color: #f8fafc;
-    padding-left: 14px;
-    padding-right: 14px;
+    font-size: 15px;
+    color: #ffffff;
+    padding-left: 10px;
+    padding-right: 12px;
   }}
   td.plain {{
-    color: #94a3b8;
-    padding-right: 14px;
+    color: #cbd5e1;
+    padding-right: 12px;
   }}
   td.full {{
-    color: #cbd5e1;
+    color: #e2e8f0;
+    font-weight: 600;
     text-align: center;
-    padding-right: 14px;
+    padding-right: 12px;
   }}
   td.task {{
     text-align: center;
     padding: 5px 5px;
-    font-size: 12.5px;
-    font-weight: 600;
+    font-size: 13px;
+    font-weight: 700;
   }}
-  td.task.c-100 {{ color: #34d399; background: rgba(16, 185, 129, 0.12); }}
-  td.task.c-95  {{ color: #86efac; background: rgba(34, 197, 94, 0.06); }}
+  td.task.c-100 {{ color: #34d399; background: rgba(16, 185, 129, 0.14); }}
+  td.task.c-95  {{ color: #86efac; background: rgba(34, 197, 94, 0.08); }}
   td.task.c-85  {{ color: #fde047; }}
   td.task.c-70  {{ color: #fb923c; }}
-  td.task.c-50  {{ color: #f87171; background: rgba(248, 113, 113, 0.08); }}
-  td.task.c-low {{ color: #ef4444; background: rgba(239, 68, 68, 0.14); }}
+  td.task.c-50  {{ color: #f87171; background: rgba(248, 113, 113, 0.10); }}
+  td.task.c-low {{ color: #ff6b6b; background: rgba(239, 68, 68, 0.18); }}
   td.date {{
-    color: #64748b;
-    font-size: 12px;
+    color: #94a3b8;
+    font-size: 12.5px;
     font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
-    padding-left: 16px;
+    padding-left: 12px;
   }}
   .footer {{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-top: 14px;
-    padding-top: 12px;
-    border-top: 1px solid #1e2738;
-    font-size: 11.5px;
-    color: #6e7f99;
+    margin-top: 12px;
+    padding-top: 11px;
+    border-top: 1px solid #222d40;
+    font-size: 12px;
+    color: #8fa1bc;
   }}
   .footer code {{
-    color: #94a3b8;
+    color: #cbd5e1;
+    font-weight: 600;
     font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
   }}
 </style>
