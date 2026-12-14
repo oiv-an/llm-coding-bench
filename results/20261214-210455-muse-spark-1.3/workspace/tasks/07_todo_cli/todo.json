@@ -1,0 +1,64 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Купить молоко",
+      "done": true,
+      "due": "2026-03-01",
+      "priority": "high",
+      "tags": [
+        "dom"
+      ]
+    }
+  ],
+  "max_id": 1,
+  "undo": [
+    {
+      "action": "add",
+      "id": 1,
+      "before": {
+        "tasks": []
+      },
+      "after": [
+        {
+          "id": 1,
+          "title": "Купить молоко",
+          "done": false,
+          "due": "2026-03-01",
+          "priority": "high",
+          "tags": [
+            "dom"
+          ]
+        }
+      ]
+    },
+    {
+      "action": "done",
+      "id": 1,
+      "before": [
+        {
+          "id": 1,
+          "title": "Купить молоко",
+          "done": false,
+          "due": "2026-03-01",
+          "priority": "high",
+          "tags": [
+            "dom"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "id": 1,
+          "title": "Купить молоко",
+          "done": true,
+          "due": "2026-03-01",
+          "priority": "high",
+          "tags": [
+            "dom"
+          ]
+        }
+      ]
+    }
+  ]
+}
