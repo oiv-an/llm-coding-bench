@@ -35,6 +35,7 @@ echo "Archived to $RUN/workspace"
 
 "$PYTHON" "$BENCH_ROOT/eval/grader/grade.py" "$RUN/workspace" --out "$RUN" || echo "GRADER FAILED (see above)"
 "$PYTHON" "$BENCH_ROOT/eval/grader/leaderboard.py"
+"$PYTHON" "$BENCH_ROOT/eval/grader/render_image.py" --highlight "$LABEL" || echo "render_image skipped"
 
 if [[ "$KEEP" != "--keep" ]]; then
   reset_workspace
