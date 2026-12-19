@@ -1,0 +1,73 @@
+{
+  "root": "results/20261219-141140-muse-glimmer-1.5-30b-q4k/workspace",
+  "plain_score": 98.4,
+  "weighted_score": 97.8,
+  "fully_solved": 8,
+  "tasks": {
+    "01": {
+      "passed": 37,
+      "total": 37,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "02": {
+      "passed": 32,
+      "total": 32,
+      "fails": [],
+      "seconds": 0.0
+    },
+    "03": {
+      "passed": 20,
+      "total": 20,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "04": {
+      "passed": 42,
+      "total": 42,
+      "fails": [],
+      "seconds": 0.0
+    },
+    "05": {
+      "passed": 29,
+      "total": 29,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "06": {
+      "passed": 19,
+      "total": 19,
+      "fails": [],
+      "seconds": 12.0
+    },
+    "07": {
+      "passed": 14,
+      "total": 16,
+      "fails": [
+        "t_undo_mixed: got (['Undone edit #1', 'Undone rm #2', 'Undone done #1', 'Undone add #2', 'Undone add #1'], ['#1 [ ] a']), expected (['Undone edit #1', 'Undone rm #2', 'Undone done #1', 'Undone add #2', 'Undone add #1'], ['No tasks'])",
+        "t_errors: exit 2 for ('done', 'abc')"
+      ],
+      "seconds": 2.9
+    },
+    "08": {
+      "passed": 25,
+      "total": 26,
+      "fails": [
+        "max size uniform: AssertionError: too slow: > 10.0s"
+      ],
+      "seconds": 25.6
+    },
+    "09": {
+      "passed": 93,
+      "total": 93,
+      "fails": [],
+      "seconds": 0.1
+    },
+    "10": {
+      "passed": 16,
+      "total": 16,
+      "fails": [],
+      "seconds": 5.2
+    }
+  }
+}

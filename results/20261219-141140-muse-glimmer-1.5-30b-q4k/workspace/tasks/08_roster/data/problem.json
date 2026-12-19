@@ -1,0 +1,31 @@
+{
+  "days": 14,
+  "people": [
+    {
+      "name": "Анна",
+      "max_shifts": 4,
+      "min_shifts": 2,
+      "unavailable": [0, 6, 13],
+      "cost": { "5": 3, "12": 3 }
+    },
+    { "name": "Борис", "max_shifts": 5, "cost": { "0": 0, "1": 2, "7": 0 } },
+    {
+      "name": "Вера",
+      "max_shifts": 3,
+      "min_shifts": 1,
+      "unavailable": [2, 3, 4]
+    },
+    { "name": "Глеб", "max_shifts": 4, "cost": { "6": 5, "13": 5 } },
+    {
+      "name": "Дина",
+      "max_shifts": 3,
+      "unavailable": [8, 9, 10, 11],
+      "cost": { "5": 0, "6": 0 }
+    }
+  ],
+  "default_cost": 2,
+  "forbidden_pairs": [
+    ["Анна", "Борис"],
+    ["Глеб", "Дина"]
+  ]
+}
