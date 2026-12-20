@@ -1,0 +1,8 @@
+{
+  "tasks": [
+    {"id": 1, "title": "Оплатить интернет", "done": true, "due": "2026-02-01"},
+    {"id": 2, "title": "Позвонить бухгалтеру", "done": false, "due": null, "priority": "high", "tags": ["работа"]},
+    {"id": 5, "title": "Купить молоко", "done": false, "due": "2026-03-01", "priority": "low", "tags": ["дом", "срочно"]},
+    {"id": 6, "title": "Отчёт за квартал", "done": false, "due": "2026-04-15"}
+  ]
+}
